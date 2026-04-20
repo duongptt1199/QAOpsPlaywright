@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6723","Test3","chromium","2025-12-23","failed","2025-12-23","","Reporters.spec.js","",""
+"","3909","Test2","chromium","2025-12-23","passed","2025-12-23","","Reporters.spec.js","",""
+"","1888","Test1","chromium","2025-12-23","passed","2025-12-23","","Reporters.spec.js","",""

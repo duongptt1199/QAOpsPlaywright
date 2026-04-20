@@ -1,0 +1,8 @@
+{
+  id: 1,
+  category: { id: 1, name: 'dog' },
+  name: 'mix',
+  photoUrls: [ 'string' ],
+  tags: [ { id: 1, name: 'mix' } ],
+  status: 'available'
+}
